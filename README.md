@@ -8,7 +8,11 @@
 
 ## Скачать Miranagi
 
-Публичная публикация первого подписанного APK готовится. Установочные файлы будут доступны в разделе [Releases](https://github.com/denisiqtsu/miranagi-releases/releases).
+[**Скачать Miranagi 0.5.2 (APK)**](https://github.com/denisiqtsu/miranagi-releases/releases/download/v0.5.2/Miranagi-0.5.2.apk)
+
+Android 10+ · ARM64 · 61,7 МиБ · официальный подписанный APK.
+
+[Описание актуального релиза и SHA-256](https://github.com/denisiqtsu/miranagi-releases/releases/latest) · [Все релизы](https://github.com/denisiqtsu/miranagi-releases/releases).
 
 Этот репозиторий предназначен для официального распространения приложения и истории обновлений. Исходный код разработки не публикуется.
 
