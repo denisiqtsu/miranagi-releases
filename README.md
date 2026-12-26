@@ -55,6 +55,6 @@ Android 10+ · ARM64 · 61,7 МиБ · официальный подписанн
 
 ## Связь
 
-[Официальный сайт Miranagi](https://miranagi.ru/) · [Правовая информация](https://miranagi.ru/legal.html) · [Обратная связь и сообщения об ошибках](https://github.com/denisiqtsu/miranagi-releases/issues)
+[Официальный сайт Miranagi](https://miranagi.ru/) · [Правовая информация](https://miranagi.ru/legal.html) · [Обсуждение на 4PDA](https://4pda.to/forum/index.php?showtopic=1132534) · [Сообщения об ошибках](https://github.com/denisiqtsu/miranagi-releases/issues)
 
 © Miranagi · 2026
