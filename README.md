@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://miranagi.ru/logo.svg" alt="Логотип Miranagi" width="104">
+  <img src="./assets/miranagi_logo.png" alt="Логотип Miranagi" width="132">
   <h1>Miranagi</h1>
   <p><strong>Манга, вебтуны и аниме в одном Android-приложении.</strong></p>
   <p><a href="https://miranagi.ru/">Официальный сайт</a> · <a href="https://github.com/denisiqtsu/miranagi-releases/releases">Все релизы</a></p>
