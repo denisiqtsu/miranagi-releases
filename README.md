@@ -8,9 +8,9 @@
 
 ## Скачать Miranagi
 
-[**Скачать Miranagi 0.7.9 (APK)**](https://github.com/denisiqtsu/miranagi-releases/releases/download/v0.7.9/Miranagi-0.7.9.apk)
+[**Скачать Miranagi 0.7.9.1 (APK)**](https://github.com/denisiqtsu/miranagi-releases/releases/download/v0.7.9.1/Miranagi-0.7.9.1.apk)
 
-Android 10+ · ARM64 · 65,1 МиБ · официальный подписанный APK.
+Android 10+ · ARM64 · 65,3 МиБ · официальный подписанный APK.
 
 [Описание актуального релиза и SHA-256](https://github.com/denisiqtsu/miranagi-releases/releases/latest) · [Все релизы](https://github.com/denisiqtsu/miranagi-releases/releases).
 
@@ -39,6 +39,7 @@ Android 10+ · ARM64 · 65,1 МиБ · официальный подписанн
 
 | Версия | Что нового |
 | :--- | :--- |
+| **[0.7.9.1](https://github.com/denisiqtsu/miranagi-releases/releases/tag/v0.7.9.1)** | Оптимизация кэшей, каталога, истории, интерфейса, живых фонов и сетевых запросов. |
 | **[0.7.9](https://github.com/denisiqtsu/miranagi-releases/releases/tag/v0.7.9)** | Новые жанровые и сезонные фильтры, поиск по сюжету, похожие и случайные аниме, компактная главная. |
 | **[0.7.8.2](https://github.com/denisiqtsu/miranagi-releases/releases/tag/v0.7.8.2)** | Поиск по кадру: автоматическое сопоставление с каталогом, русские названия и обложки без дополнительного нажатия; предупреждения о слабых совпадениях. |
 | **[0.7.8.1](https://github.com/denisiqtsu/miranagi-releases/releases/tag/v0.7.8.1)** | Исправление поиска по кадру: резервный облачный маршрут, локальный числовой отпечаток без отправки изображений, кэш и обработка общей квоты. |
