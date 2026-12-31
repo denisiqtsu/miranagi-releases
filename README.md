@@ -8,9 +8,9 @@
 
 ## Скачать Miranagi
 
-[**Скачать Miranagi 0.7.9.1 (APK)**](https://github.com/denisiqtsu/miranagi-releases/releases/download/v0.7.9.1/Miranagi-0.7.9.1.apk)
+[**Скачать Miranagi 0.7.11.1 (APK)**](https://github.com/denisiqtsu/miranagi-releases/releases/download/v0.7.11.1/Miranagi-0.7.11.1.apk)
 
-Android 10+ · ARM64 · 65,3 МиБ · официальный подписанный APK.
+Android 10+ · ARM64 · 159,6 МиБ · официальный подписанный APK.
 
 [Описание актуального релиза и SHA-256](https://github.com/denisiqtsu/miranagi-releases/releases/latest) · [Все релизы](https://github.com/denisiqtsu/miranagi-releases/releases).
 
@@ -39,6 +39,7 @@ Android 10+ · ARM64 · 65,3 МиБ · официальный подписанн
 
 | Версия | Что нового |
 | :--- | :--- |
+| **[0.7.11.1](https://github.com/denisiqtsu/miranagi-releases/releases/tag/v0.7.11.1)** | Семантический поиск по сюжету с локальной моделью USER2-small, выбор альтернативного плеера AniVibe при наличии доступного варианта. |
 | **[0.7.9.1](https://github.com/denisiqtsu/miranagi-releases/releases/tag/v0.7.9.1)** | Оптимизация кэшей, каталога, истории, интерфейса, живых фонов и сетевых запросов. |
 | **[0.7.9](https://github.com/denisiqtsu/miranagi-releases/releases/tag/v0.7.9)** | Новые жанровые и сезонные фильтры, поиск по сюжету, похожие и случайные аниме, компактная главная. |
 | **[0.7.8.2](https://github.com/denisiqtsu/miranagi-releases/releases/tag/v0.7.8.2)** | Поиск по кадру: автоматическое сопоставление с каталогом, русские названия и обложки без дополнительного нажатия; предупреждения о слабых совпадениях. |
